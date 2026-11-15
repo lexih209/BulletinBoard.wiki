@@ -4,7 +4,8 @@ BulletinBoard is a campus bulletin board application that allows users to create
 
 ## Project Documentation
 
-- [[Administrator Setup and Testing Guide](https://github.com/lexih209/BulletinBoard/wiki/Home/Administrator-Setup-and-Testing-Guide)](Administrator-Setup-and-Testing-Guide) – Instructions for configuring administrator accounts, running the application locally, and testing administrator permissions.
+[Administrator Setup and Testing Guide](https://github.com/lexih209/BulletinBoard/wiki/Administrator-Setup-and-Testing-Guide) 
+– Instructions for configuring administrator accounts, running the application locally, and testing administrator permissions.
 - [[Alpha Release Demo](https://github.com/lexih209/BulletinBoard/wiki/Home/Alpha-Release-Demo)](Alpha-Release-Demo) – Project demonstration and alpha release information.
 
 ## Project Features
